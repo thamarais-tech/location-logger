@@ -12,6 +12,8 @@ Programming Language: Kotlin
 Database: Realm **
 
 Drive link for apk and video reference : https://drive.google.com/drive/folders/1Dn_pSBwvVUlPoiqDDfz8xAD3U4rRMj2G?usp=sharing
+***** Map key removed from project *****
+
 Architecture
 
 Kotlin, MVVM, Realm for local storage, Google Maps SDK.
